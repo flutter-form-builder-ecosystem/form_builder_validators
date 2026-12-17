@@ -250,6 +250,7 @@ Validators support default `errorText` messages in these languages:
 - Thai (th)
 - Turkish (tr)
 - Ukrainian (uk)
+- Urdu (ur)
 - Vietnamese (vi)
 
 And you can still add your custom error messages.
